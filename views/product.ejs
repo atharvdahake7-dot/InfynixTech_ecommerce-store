@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title><%= product.name %></title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="card">
+
+    <img src="/<%= product.image %>">
+
+    <h1><%= product.name %></h1>
+
+    <h2>₹<%= product.price %></h2>
+
+    <p><%= product.description %></p>
+
+    <a href="/add-to-cart/<%= product._id %>">
+        <button>Add To Cart</button>
+    </a>
+
+</div>
+
+</body>
+</html>

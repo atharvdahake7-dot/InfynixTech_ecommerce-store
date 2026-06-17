@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce Store</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+        <h1>TEST EJS FILE</h1>
+        <h1>My E-Commerce Store</h1>
+
+<% if(user){ %>
+    <h3>Welcome <%= user.name %></h3>
+<% } %>
+
+<div class="container">
+
+<% products.forEach(product => { %>
+
+<div class="card">
+
+    <img src="/<%= product.image %>">
+
+    <h2><%= product.name %></h2>
+
+    <p>₹<%= product.price %></p>
+
+    <p><%= product.description %></p>
+
+    <a href="/product/<%= product._id %>">
+        <button>View Product</button>
+    </a>
+
+</div>
+
+<% }) %>
+
+
+</div>
+
+</body>
+</html>
